@@ -1,0 +1,8 @@
+Groq/.venv/
+Groq/__pycache__/
+Groq/*.pyc
+Groq/.env  
+Gemini/.venv/
+Gemini/__pycache__/
+Gemini/*.pyc
+Gemini/.env 
